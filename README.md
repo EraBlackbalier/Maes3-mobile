@@ -1,101 +1,58 @@
-# Maes3 Mobile App 📱
+# Maes3 Mobile App
 
-App móvil de Maes3 - Plataforma educativa con auto-detección de servidor Laravel.
+Aplicación móvil de Maes3 - Plataforma educativa con auto-detección de servidor Laravel.
 
-## ✨ Características Principales
+## Funciones de la Aplicación
 
-- 🔍 **Auto-detección de servidor**: Encuentra automáticamente tu servidor Laravel sin configuración manual
-- 🌐 **Adaptable a cambios de red**: Funciona en cualquier red WiFi
-- 🔐 **Autenticación segura**: Login y registro con Laravel Sanctum
-- 📊 **Feed personalizado**: Contenido educativo adaptado a tus intereses
-- 🎨 **UI moderna**: Interfaz intuitiva y responsive
+### Autenticación y Seguridad
+- Registro de nuevos usuarios con validación de datos
+- Inicio de sesión con credenciales (email y contraseña)
+- Autenticación segura mediante Laravel Sanctum
+- Cierre de sesión y gestión de tokens de autenticación
+- Almacenamiento seguro de credenciales en el dispositivo
 
-## Get started
+### Gestión de Perfil
+- Visualización de información del perfil del usuario
+- Edición de datos personales (nombre, email, biografía)
+- Actualización de foto de perfil
+- Cambio de contraseña
+- Visualización de estadísticas del usuario
 
-1. Install dependencies
+### Conexión con Servidor
+- Auto-detección automática del servidor Laravel en la red local
+- Configuración manual de IP y puerto del servidor
+- Prueba de conectividad con el servidor
+- Indicador visual del estado de conexión
+- Adaptación automática a cambios de red WiFi
+- Almacenamiento persistente de la configuración del servidor
 
-   ```bash
-   npm install
-   ```
+### Feed de Contenido
+- Visualización de publicaciones educativas
+- Scroll infinito con carga paginada de contenido
+- Actualización mediante pull-to-refresh
+- Filtrado de contenido por categorías
+- Búsqueda de publicaciones
+- Visualización de imágenes y multimedia en las publicaciones
 
-2. Start the app
+### Interacción Social
+- Sistema de likes en publicaciones
+- Comentarios en publicaciones
+- Compartir contenido
+- Seguir y dejar de seguir a otros usuarios
+- Notificaciones de interacciones
 
-   ```bash
-   npx expo start
-   ```
+### Navegación
+- Navegación entre pantallas mediante Expo Router
+- Pantalla de inicio (Home)
+- Pantalla de perfil
+- Pantalla de configuración
+- Pantalla de búsqueda
+- Navegación por pestañas (tabs)
+- Stack de navegación para vistas detalladas
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## 🔧 Configuración del Servidor
-
-### ⚡ Configuración Manual (Recomendado)
-
-La forma más rápida de conectar tu app con el servidor Laravel:
-
-1. **Inicia tu servidor Laravel**:
-   ```bash
-   php artisan serve
-   ```
-
-2. **Encuentra tu IP local**:
-   - Windows: `ipconfig`
-   - Mac/Linux: `ifconfig`
-   - Busca algo como: `192.168.1.100`
-
-3. **Configura en la app**:
-   - Abre la app móvil
-   - En la pantalla de login, presiona **"⚙️ Configurar Servidor"**
-   - Ingresa tu IP (ej: `192.168.100.74`)
-   - Ingresa el puerto (por defecto: `8000`)
-   - Presiona **"Conectar"**
-
-4. **¡Listo!** El indicador mostrará 🟢 **Conectado**
-
-### 🔍 Auto-detección (Alternativa)
-
-Si prefieres que la app busque automáticamente:
-
-1. Presiona **"Buscar Servidor"** en la pantalla de configuración
-2. La app probará múltiples IPs y puertos
-3. Se conectará automáticamente cuando encuentre el servidor
-
-📖 **Guía completa**: [CONFIGURACION_MANUAL.md](CONFIGURACION_MANUAL.md)
-📖 **Auto-detección**: [docs/AUTO_SERVER_DISCOVERY.md](docs/AUTO_SERVER_DISCOVERY.md)
-
-## 📚 Documentación
-
-- [Configuración de API](docs/CONFIGURACION_API.md) - Endpoints y servicios disponibles
-- [Auto-detección de Servidor](docs/AUTO_SERVER_DISCOVERY.md) - Sistema de detección automática
-
-## 🛠️ Tecnologías
-
-- **React Native** con Expo
-- **TypeScript**
-- **Expo Router** - Navegación file-based
-- **Axios** - Cliente HTTP
-- **AsyncStorage** - Almacenamiento local
-- **expo-network** - Detección de red
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Almacenamiento Local
+- Caché de datos del usuario
+- Almacenamiento de preferencias de la aplicación
+- Persistencia de la configuración del servidor
+- Gestión de tokens de autenticación
+- Almacenamiento de estado de la sesión
